@@ -5239,7 +5239,7 @@ return function()
             },
             prerequisites = { 'space-science-pack' },
             unit = {
-                count = 2000,
+                count = 5000,
                 ingredients = {
                     { 'automation-science-pack', 1 },
                     { 'logistic-science-pack', 1 },
@@ -5337,7 +5337,7 @@ return function()
             },
             prerequisites = { 'lithium-processing' },
             unit = {
-                count = 2000,
+                count = 5000,
                 ingredients = {
                     { 'automation-science-pack', 1 },
                     { 'logistic-science-pack', 1 },
@@ -5502,7 +5502,7 @@ return function()
             },
             prerequisites = { 'holmium-processing' },
             unit = {
-                count = 2000,
+                count = 5000,
                 ingredients = {
                     { 'automation-science-pack', 1 },
                     { 'logistic-science-pack', 1 },
