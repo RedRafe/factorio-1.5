@@ -3263,6 +3263,10 @@ return function()
                     type = 'unlock-recipe',
                     recipe = 'satellite',
                 },
+                {
+                    type = 'unlock-recipe',
+                    recipe = 'cargo-bay',
+                },
             },
             prerequisites = {
                 'concrete',
