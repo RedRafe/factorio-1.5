@@ -43,7 +43,7 @@ for _, _type in pairs(data.raw) do
         if p.subgroup == 'space-platform' then
             p.subgroup = 'space-related'
         end
-        if p.subgroup and not data.raw['item-subgroup'] then
+        if p.subgroup and not data.raw['item-subgroup'][p.subgroup] then
             p.subgroup = nil
         end
     end
