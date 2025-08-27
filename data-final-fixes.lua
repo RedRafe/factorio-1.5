@@ -39,6 +39,13 @@ for _, _type in pairs(data.raw) do
             end
             p.energy_source.emissions_per_minute.spores = nil
         end
+
+        if p.subgroup == 'space-platform' then
+            p.subgroup = 'space-related'
+        end
+        if p.subgroup and not data.raw['item-subgroup'] then
+            p.subgroup = nil
+        end
     end
 end
 
