@@ -1,9 +1,9 @@
+-- source https://mods.factorio.com/mod/aai-loaders
+
 if not mods['aai-loaders'] then
     return
 end
 
-data.raw.recipe['aai-loader'].category = 'metallurgy-or-assembling'
-data.raw.recipe['aai-fast-loader'].category = 'metallurgy-or-assembling'
 data.raw.recipe['aai-turbo-loader'].category = 'metallurgy'
 data.raw.technology['aai-turbo-loader'].unit.ingredients = {
     { 'automation-science-pack', 1 },

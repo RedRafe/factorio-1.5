@@ -34,4 +34,11 @@ data:extend({
         default_value = true,
         order = 'o-[quality-wagons]'
     },
+    {
+        type = 'bool-setting',
+        name = 'f15-speed-mining-drills',
+        setting_type = 'startup',
+        default_value = true,
+        order = 'o-[quality-wagons]'
+    },
 })

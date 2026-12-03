@@ -9,7 +9,7 @@ return function()
                 icon = '__base__/graphics/icons/parameter/parameter-' .. number .. '.png',
                 localised_name = { 'parameter-x', tostring(number) },
                 subgroup = 'parameters',
-                category = 'parameters',
+                categories = { 'parameters' },
                 order = 'a',
                 parameter = true,
                 allow_productivity = true,
@@ -26,7 +26,7 @@ return function()
         {
             type = 'recipe',
             name = 'speed-module',
-            category = 'electronics-or-assembling',
+            categories = { 'crafting', 'electromagnetics' },
             enabled = false,
             ingredients = {
                 { type = 'item', name = 'advanced-circuit', amount = 5 },
@@ -38,7 +38,7 @@ return function()
         {
             type = 'recipe',
             name = 'speed-module-2',
-            category = 'electronics-or-assembling',
+            categories = { 'crafting', 'electromagnetics' },
             enabled = false,
             ingredients = {
                 { type = 'item', name = 'speed-module', amount = 4 },
@@ -51,7 +51,7 @@ return function()
         {
             type = 'recipe',
             name = 'speed-module-3',
-            category = 'electronics-or-assembling',
+            categories = { 'crafting', 'electromagnetics' },
             enabled = false,
             ingredients = {
                 { type = 'item', name = 'speed-module-2', amount = 4 },
@@ -64,7 +64,7 @@ return function()
         {
             type = 'recipe',
             name = 'productivity-module',
-            category = 'electronics-or-assembling',
+            categories = { 'crafting', 'electromagnetics' },
             enabled = false,
             ingredients = {
                 { type = 'item', name = 'advanced-circuit', amount = 5 },
@@ -76,7 +76,7 @@ return function()
         {
             type = 'recipe',
             name = 'productivity-module-2',
-            category = 'electronics-or-assembling',
+            categories = { 'crafting', 'electromagnetics' },
             enabled = false,
             ingredients = {
                 { type = 'item', name = 'productivity-module', amount = 4 },
@@ -89,7 +89,7 @@ return function()
         {
             type = 'recipe',
             name = 'productivity-module-3',
-            category = 'electronics-or-assembling',
+            categories = { 'crafting', 'electromagnetics' },
             enabled = false,
             ingredients = {
                 { type = 'item', name = 'productivity-module-2', amount = 4 },
@@ -102,7 +102,7 @@ return function()
         {
             type = 'recipe',
             name = 'efficiency-module',
-            category = 'electronics-or-assembling',
+            categories = { 'crafting', 'electromagnetics' },
             enabled = false,
             ingredients = {
                 { type = 'item', name = 'advanced-circuit', amount = 5 },
@@ -114,7 +114,7 @@ return function()
         {
             type = 'recipe',
             name = 'efficiency-module-2',
-            category = 'electronics-or-assembling',
+            categories = { 'crafting', 'electromagnetics' },
             enabled = false,
             ingredients = {
                 { type = 'item', name = 'efficiency-module', amount = 4 },
@@ -127,7 +127,7 @@ return function()
         {
             type = 'recipe',
             name = 'efficiency-module-3',
-            category = 'electronics-or-assembling',
+            categories = { 'crafting', 'electromagnetics' },
             enabled = false,
             ingredients = {
                 { type = 'item', name = 'efficiency-module-2', amount = 4 },
@@ -152,7 +152,7 @@ return function()
         {
             type = 'recipe',
             name = 'basic-oil-processing',
-            category = 'oil-processing',
+            categories = { 'oil-processing' },
             enabled = false,
             energy_required = 5,
             ingredients = {
@@ -171,7 +171,7 @@ return function()
         {
             type = 'recipe',
             name = 'advanced-oil-processing',
-            category = 'oil-processing',
+            categories = { 'oil-processing' },
             enabled = false,
             energy_required = 5,
             ingredients = {
@@ -192,7 +192,7 @@ return function()
         {
             type = 'recipe',
             name = 'coal-liquefaction',
-            category = 'oil-processing',
+            categories = { 'oil-processing' },
             enabled = false,
             energy_required = 5,
             ingredients = {
@@ -215,7 +215,7 @@ return function()
         {
             type = 'recipe',
             name = 'heavy-oil-cracking',
-            category = 'chemistry',
+            categories = { 'chemistry', 'organic' },
             enabled = false,
             energy_required = 2,
             ingredients = {
@@ -241,7 +241,7 @@ return function()
         {
             type = 'recipe',
             name = 'light-oil-cracking',
-            category = 'chemistry',
+            categories = { 'chemistry', 'organic' },
             enabled = false,
             energy_required = 2,
             ingredients = {
@@ -267,7 +267,7 @@ return function()
         {
             type = 'recipe',
             name = 'sulfuric-acid',
-            category = 'chemistry',
+            categories = { 'chemistry', 'cryogenics' },
             subgroup = 'fluid-recipes',
             order = 'c[oil-products]-b[sulfuric-acid]',
             energy_required = 1,
@@ -291,7 +291,7 @@ return function()
         {
             type = 'recipe',
             name = 'plastic-bar',
-            category = 'chemistry',
+            categories = { 'chemistry', 'cryogenics' },
             energy_required = 1,
             enabled = false,
             auto_recycle = false,
@@ -314,7 +314,7 @@ return function()
         {
             type = 'recipe',
             name = 'solid-fuel-from-light-oil',
-            category = 'chemistry',
+            categories = { 'chemistry' },
             energy_required = 1,
             ingredients = {
                 { type = 'fluid', name = 'light-oil', amount = 10 },
@@ -338,7 +338,7 @@ return function()
         {
             type = 'recipe',
             name = 'solid-fuel-from-petroleum-gas',
-            category = 'chemistry',
+            categories = { 'chemistry' },
             energy_required = 1,
             ingredients = {
                 { type = 'fluid', name = 'petroleum-gas', amount = 20 },
@@ -362,7 +362,7 @@ return function()
         {
             type = 'recipe',
             name = 'solid-fuel-from-heavy-oil',
-            category = 'chemistry',
+            categories = { 'chemistry' },
             energy_required = 1,
             ingredients = {
                 { type = 'fluid', name = 'heavy-oil', amount = 20 },
@@ -386,7 +386,7 @@ return function()
         {
             type = 'recipe',
             name = 'sulfur',
-            category = 'chemistry',
+            categories = { 'chemistry', 'cryogenics' },
             energy_required = 1,
             enabled = false,
             auto_recycle = false,
@@ -409,7 +409,7 @@ return function()
         {
             type = 'recipe',
             name = 'lubricant',
-            category = 'chemistry',
+            categories = { 'chemistry' },
             enabled = false,
             energy_required = 1,
             ingredients = {
@@ -431,7 +431,7 @@ return function()
         {
             type = 'recipe',
             name = 'barrel',
-            category = 'crafting',
+            categories = { 'crafting' },
             energy_required = 1,
             subgroup = 'intermediate-product',
             enabled = false,
@@ -548,7 +548,7 @@ return function()
         {
             type = 'recipe',
             name = 'discharge-defense-equipment',
-            category = 'electronics-or-assembling',
+            categories = { 'crafting', 'electromagnetics' },
             enabled = false,
             energy_required = 10,
             ingredients = {
@@ -700,7 +700,7 @@ return function()
         {
             type = 'recipe',
             name = 'electronic-circuit',
-            category = 'electronics-or-assembling',
+            categories = { 'crafting', 'electromagnetics' },
             ingredients = {
                 { type = 'item', name = 'iron-plate', amount = 1 },
                 { type = 'item', name = 'copper-cable', amount = 3 },
@@ -712,7 +712,7 @@ return function()
         {
             type = 'recipe',
             name = 'transport-belt',
-            category = 'metallurgy-or-assembling',
+            categories = { 'crafting', 'metallurgy' },
             ingredients = {
                 { type = 'item', name = 'iron-plate', amount = 1 },
                 { type = 'item', name = 'iron-gear-wheel', amount = 1 },
@@ -804,7 +804,7 @@ return function()
         {
             type = 'recipe',
             name = 'copper-cable',
-            category = 'electronics-or-assembling',
+            categories = { 'crafting', 'electromagnetics' },
             enabled = false,
             ingredients = { { type = 'item', name = 'copper-plate', amount = 1 } },
             results = { { type = 'item', name = 'copper-cable', amount = 2 } },
@@ -813,7 +813,7 @@ return function()
         {
             type = 'recipe',
             name = 'small-electric-pole',
-            category = 'electronics-or-assembling',
+            categories = { 'crafting', 'electromagnetics' },
             enabled = false,
             ingredients = {
                 { type = 'item', name = 'wood', amount = 1 },
@@ -979,7 +979,7 @@ return function()
         {
             type = 'recipe',
             name = 'splitter',
-            category = 'metallurgy-or-assembling',
+            categories = { 'crafting', 'metallurgy' },
             enabled = false,
             energy_required = 1,
             ingredients = {
@@ -992,7 +992,7 @@ return function()
         {
             type = 'recipe',
             name = 'underground-belt',
-            category = 'metallurgy-or-assembling',
+            categories = { 'crafting', 'metallurgy' },
             enabled = false,
             energy_required = 1,
             ingredients = {
@@ -1032,7 +1032,7 @@ return function()
             type = 'recipe',
             name = 'engine-unit',
             energy_required = 10,
-            category = 'advanced-crafting',
+            categories = { 'advanced-crafting' },
             ingredients = {
                 { type = 'item', name = 'steel-plate', amount = 1 },
                 { type = 'item', name = 'iron-gear-wheel', amount = 1 },
@@ -1052,7 +1052,7 @@ return function()
         {
             type = 'recipe',
             name = 'big-electric-pole',
-            category = 'electronics-or-assembling',
+            categories = { 'crafting', 'electromagnetics' },
             enabled = false,
             ingredients = {
                 { type = 'item', name = 'iron-stick', amount = 8 },
@@ -1064,7 +1064,7 @@ return function()
         {
             type = 'recipe',
             name = 'medium-electric-pole',
-            category = 'electronics-or-assembling',
+            categories = { 'crafting', 'electromagnetics' },
             enabled = false,
             ingredients = {
                 { type = 'item', name = 'iron-stick', amount = 4 },
@@ -1153,7 +1153,7 @@ return function()
         {
             type = 'recipe',
             name = 'fast-underground-belt',
-            category = 'metallurgy-or-assembling',
+            categories = { 'crafting', 'metallurgy' },
             energy_required = 2,
             enabled = false,
             ingredients = {
@@ -1165,7 +1165,7 @@ return function()
         {
             type = 'recipe',
             name = 'fast-splitter',
-            category = 'metallurgy-or-assembling',
+            categories = { 'crafting', 'metallurgy' },
             enabled = false,
             energy_required = 2,
             ingredients = {
@@ -1180,7 +1180,7 @@ return function()
             name = 'concrete',
             energy_required = 10,
             enabled = false,
-            category = 'crafting-with-fluid',
+            categories = { 'crafting-with-fluid' },
             ingredients = {
                 { type = 'item', name = 'stone-brick', amount = 5 },
                 { type = 'item', name = 'iron-ore', amount = 1 },
@@ -1193,7 +1193,7 @@ return function()
             name = 'hazard-concrete',
             energy_required = 0.25,
             enabled = false,
-            category = 'crafting',
+            categories = { 'crafting' },
             ingredients = {
                 { type = 'item', name = 'concrete', amount = 10 },
             },
@@ -1204,7 +1204,7 @@ return function()
             name = 'refined-concrete',
             energy_required = 15,
             enabled = false,
-            category = 'crafting-with-fluid',
+            categories = { 'crafting-with-fluid' },
             ingredients = {
                 { type = 'item', name = 'concrete', amount = 20 },
                 { type = 'item', name = 'iron-stick', amount = 8 },
@@ -1218,7 +1218,7 @@ return function()
             name = 'refined-hazard-concrete',
             energy_required = 0.25,
             enabled = false,
-            category = 'crafting',
+            categories = { 'crafting' },
             ingredients = {
                 { type = 'item', name = 'refined-concrete', amount = 10 },
             },
@@ -1230,7 +1230,7 @@ return function()
             energy_required = 0.5,
             enabled = false,
             auto_recycle = false,
-            category = 'crafting',
+            categories = { 'crafting' },
             ingredients = {
                 { type = 'item', name = 'stone', amount = 50 },
             },
@@ -1239,7 +1239,7 @@ return function()
         {
             type = 'recipe',
             name = 'fast-transport-belt',
-            category = 'metallurgy-or-assembling',
+            categories = { 'crafting', 'metallurgy' },
             enabled = false,
             ingredients = {
                 { type = 'item', name = 'iron-gear-wheel', amount = 5 },
@@ -1250,7 +1250,7 @@ return function()
         {
             type = 'recipe',
             name = 'solar-panel',
-            category = 'electronics-or-assembling',
+            categories = { 'crafting', 'electromagnetics' },
             energy_required = 10,
             enabled = false,
             ingredients = {
@@ -1330,7 +1330,7 @@ return function()
         {
             type = 'recipe',
             name = 'copper-plate',
-            category = 'smelting',
+            categories = { 'smelting' },
             auto_recycle = false,
             energy_required = 3.2,
             ingredients = { { type = 'item', name = 'copper-ore', amount = 1 } },
@@ -1340,7 +1340,7 @@ return function()
         {
             type = 'recipe',
             name = 'iron-plate',
-            category = 'smelting',
+            categories = { 'smelting' },
             auto_recycle = false,
             energy_required = 3.2,
             ingredients = { { type = 'item', name = 'iron-ore', amount = 1 } },
@@ -1350,7 +1350,7 @@ return function()
         {
             type = 'recipe',
             name = 'stone-brick',
-            category = 'smelting',
+            categories = { 'smelting' },
             energy_required = 3.2,
             enabled = true,
             ingredients = { { type = 'item', name = 'stone', amount = 2 } },
@@ -1360,7 +1360,7 @@ return function()
         {
             type = 'recipe',
             name = 'steel-plate',
-            category = 'smelting',
+            categories = { 'smelting' },
             enabled = false,
             energy_required = 16,
             ingredients = { { type = 'item', name = 'iron-plate', amount = 5 } },
@@ -1632,7 +1632,7 @@ return function()
         {
             type = 'recipe',
             name = 'flamethrower-ammo',
-            category = 'chemistry',
+            categories = { 'chemistry' },
             enabled = false,
             energy_required = 6,
             ingredients = {
@@ -1650,7 +1650,7 @@ return function()
         {
             type = 'recipe',
             name = 'express-transport-belt',
-            category = 'crafting-with-fluid-or-metallurgy',
+            categories = { 'crafting-with-fluid', 'metallurgy' },
             enabled = false,
             ingredients = {
                 { type = 'item', name = 'iron-gear-wheel', amount = 10 },
@@ -1884,7 +1884,7 @@ return function()
             type = 'recipe',
             name = 'express-underground-belt',
             energy_required = 2,
-            category = 'crafting-with-fluid-or-metallurgy',
+            categories = { 'crafting-with-fluid', 'metallurgy' },
             enabled = false,
             ingredients = {
                 { type = 'item', name = 'iron-gear-wheel', amount = 80 },
@@ -1920,7 +1920,7 @@ return function()
         {
             type = 'recipe',
             name = 'express-splitter',
-            category = 'crafting-with-fluid-or-metallurgy',
+            categories = { 'crafting-with-fluid', 'metallurgy' },
             enabled = false,
             energy_required = 2,
             ingredients = {
@@ -1934,7 +1934,7 @@ return function()
         {
             type = 'recipe',
             name = 'advanced-circuit',
-            category = 'electronics-or-assembling',
+            categories = { 'crafting', 'electromagnetics' },
             enabled = false,
             energy_required = 6,
             ingredients = {
@@ -1948,7 +1948,7 @@ return function()
         {
             type = 'recipe',
             name = 'processing-unit',
-            category = 'electronics-or-assembling',
+            categories = { 'crafting-with-fluid', 'electromagnetics' },
             enabled = false,
             energy_required = 10,
             ingredients = {
@@ -2076,7 +2076,7 @@ return function()
         {
             type = 'recipe',
             name = 'substation',
-            category = 'electronics-or-assembling',
+            categories = { 'crafting', 'electromagnetics' },
             enabled = false,
             ingredients = {
                 { type = 'item', name = 'steel-plate', amount = 10 },
@@ -2088,7 +2088,7 @@ return function()
         {
             type = 'recipe',
             name = 'accumulator',
-            category = 'electronics-or-assembling',
+            categories = { 'crafting', 'electromagnetics' },
             energy_required = 10,
             enabled = false,
             ingredients = {
@@ -2108,7 +2108,7 @@ return function()
         {
             type = 'recipe',
             name = 'beacon',
-            category = 'electronics-or-assembling',
+            categories = { 'crafting', 'electromagnetics' },
             enabled = false,
             energy_required = 15,
             ingredients = {
@@ -2149,7 +2149,7 @@ return function()
         {
             type = 'recipe',
             name = 'electric-engine-unit',
-            category = 'crafting-with-fluid',
+            categories = { 'crafting-with-fluid' },
             energy_required = 10,
             ingredients = {
                 { type = 'item', name = 'engine-unit', amount = 1 },
@@ -2177,7 +2177,7 @@ return function()
         {
             type = 'recipe',
             name = 'explosives',
-            category = 'cryogenics-or-assembling',
+            categories = { 'chemistry', 'cryogenics' },
             crafting_machine_tint = {
                 primary = { r = 0.968, g = 0.381, b = 0.259, a = 1.000 }, -- #f66142ff
                 secondary = { r = 0.892, g = 0.664, b = 0.534, a = 1.000 }, -- #e3a988ff
@@ -2197,7 +2197,7 @@ return function()
         {
             type = 'recipe',
             name = 'battery',
-            category = 'cryogenics-or-assembling',
+            categories = { 'chemistry', 'cryogenics' },
             energy_required = 4,
             enabled = false,
             ingredients = {
@@ -2253,7 +2253,7 @@ return function()
         {
             type = 'recipe',
             name = 'low-density-structure',
-            category = 'crafting',
+            categories = { 'crafting' },
             energy_required = 15,
             enabled = false,
             ingredients = {
@@ -2269,7 +2269,7 @@ return function()
             name = 'rocket-fuel',
             energy_required = 15,
             enabled = false,
-            category = 'crafting-with-fluid',
+            categories = { 'crafting-with-fluid', 'organic' },
             ingredients = {
                 { type = 'item', name = 'solid-fuel', amount = 10 },
                 { type = 'fluid', name = 'light-oil', amount = 10 },
@@ -2288,7 +2288,7 @@ return function()
             enabled = false,
             hide_from_player_crafting = true,
             auto_recycle = false,
-            category = 'rocket-building',
+            categories = { 'rocket-building' },
             ingredients = {
                 { type = 'item', name = 'processing-unit', amount = 10 },
                 { type = 'item', name = 'low-density-structure', amount = 10 },
@@ -2302,7 +2302,7 @@ return function()
             name = 'satellite',
             energy_required = 5,
             enabled = false,
-            category = 'crafting',
+            categories = { 'crafting' },
             ingredients = {
                 { type = 'item', name = 'low-density-structure', amount = 100 },
                 { type = 'item', name = 'solar-panel', amount = 100 },
@@ -2348,7 +2348,7 @@ return function()
             energy_required = 12,
             enabled = false,
             auto_recycle = false,
-            category = 'centrifuging',
+            categories = { 'centrifuging' },
             ingredients = { { type = 'item', name = 'uranium-ore', amount = 10 } },
             icon = '__base__/graphics/icons/uranium-processing.png',
             subgroup = 'uranium-processing',
@@ -2357,13 +2357,13 @@ return function()
                 {
                     type = 'item',
                     name = 'uranium-235',
-                    probability = 0.007,
+                    independent_probability = 0.007,
                     amount = 1,
                 },
                 {
                     type = 'item',
                     name = 'uranium-238',
-                    probability = 0.993,
+                    independent_probability = 0.993,
                     amount = 1,
                 },
             },
@@ -2375,7 +2375,7 @@ return function()
             energy_required = 60,
             enabled = false,
             auto_recycle = false,
-            category = 'centrifuging',
+            categories = { 'centrifuging' },
             icon = '__base__/graphics/icons/kovarex-enrichment-process.png',
             subgroup = 'uranium-processing',
             order = 'b[uranium-products]-c[kovarex-enrichment-process]',
@@ -2397,7 +2397,7 @@ return function()
             name = 'nuclear-fuel',
             energy_required = 90,
             enabled = false,
-            category = 'centrifuging',
+            categories = { 'centrifuging' },
             subgroup = 'uranium-processing',
             order = 'b[uranium-products]-d[nuclear-fuel]',
             ingredients = { { type = 'item', name = 'uranium-235', amount = 1 }, { type = 'item', name = 'rocket-fuel', amount = 1 } },
@@ -2410,7 +2410,7 @@ return function()
             energy_required = 60,
             enabled = false,
             auto_recycle = false,
-            category = 'centrifuging',
+            categories = { 'centrifuging' },
             ingredients = { { type = 'item', name = 'depleted-uranium-fuel-cell', amount = 5 } },
             icon = '__base__/graphics/icons/nuclear-fuel-reprocessing.png',
             subgroup = 'uranium-processing',
@@ -2483,7 +2483,7 @@ return function()
         {
             type = 'recipe',
             name = 'quality-module',
-            category = 'electronics-or-assembling',
+            categories = { 'crafting', 'electromagnetics' },
             enabled = false,
             ingredients = {
                 { type = 'item', name = 'electronic-circuit', amount = 5 },
@@ -2495,7 +2495,7 @@ return function()
         {
             type = 'recipe',
             name = 'quality-module-2',
-            category = 'electronics-or-assembling',
+            categories = { 'crafting', 'electromagnetics' },
             enabled = false,
             ingredients = {
                 { type = 'item', name = 'quality-module', amount = 4 },
@@ -2508,7 +2508,7 @@ return function()
         {
             type = 'recipe',
             name = 'quality-module-3',
-            category = 'electronics-or-assembling',
+            categories = { 'crafting', 'electromagnetics' },
             enabled = false,
             ingredients = {
                 { type = 'item', name = 'quality-module-2', amount = 4 },
@@ -2537,9 +2537,9 @@ return function()
         {
             type = 'recipe',
             name = 'big-mining-drill',
-            category = 'metallurgy-or-assembling',
             enabled = false,
             energy_required = 30,
+            categories = { 'metallurgy' },
             ingredients = {
                 { type = 'item', name = 'electric-mining-drill', amount = 1 },
                 { type = 'fluid', name = 'molten-iron', amount = 200 },
@@ -2552,7 +2552,7 @@ return function()
         {
             type = 'recipe',
             name = 'fusion-reactor',
-            category = 'cryogenics',
+            categories = { 'cryogenics' },
             energy_required = 60,
             enabled = false,
             ingredients = {
@@ -2572,7 +2572,7 @@ return function()
         {
             type = 'recipe',
             name = 'fusion-generator',
-            category = 'cryogenics',
+            categories = { 'cryogenics' },
             energy_required = 30,
             enabled = false,
             ingredients = {
@@ -2592,7 +2592,7 @@ return function()
         {
             type = 'recipe',
             name = 'fusion-power-cell',
-            category = 'cryogenics',
+            categories = { 'cryogenics' },
             auto_recycle = false,
             energy_required = 10,
             ingredients = {
@@ -2613,7 +2613,7 @@ return function()
         {
             type = 'recipe',
             name = 'carbon-fiber',
-            category = 'smelting',
+            categories = { 'smelting' },
             auto_recycle = false,
             energy_required = 5,
             enabled = false,
@@ -2643,6 +2643,7 @@ return function()
         {
             type = 'recipe',
             name = 'biochamber',
+            categories = { 'organic', 'crafting' },
             energy_required = 20,
             ingredients = {
                 { type = 'item', name = 'advanced-circuit', amount = 10 },
@@ -2669,7 +2670,7 @@ return function()
         {
             type = 'recipe',
             name = 'holmium-solution',
-            category = 'chemistry',
+            categories = { 'chemistry' },
             subgroup = 'fluid-recipes',
             order = 'f[holmium]-a[holmium-solution]',
             auto_recycle = false,
@@ -2695,7 +2696,7 @@ return function()
         {
             type = 'recipe',
             name = 'holmium-plate',
-            category = 'chemistry',
+            categories = { 'crafting-with-fluid', 'metallurgy' },
             auto_recycle = false,
             enabled = false,
             ingredients = {
@@ -2708,7 +2709,7 @@ return function()
         {
             type = 'recipe',
             name = 'superconductor',
-            category = 'electronics',
+            categories = { 'electromagnetics' },
             energy_required = 5,
             ingredients = {
                 { type = 'item', name = 'holmium-plate', amount = 1 },
@@ -2723,7 +2724,7 @@ return function()
         {
             type = 'recipe',
             name = 'supercapacitor',
-            category = 'electronics',
+            categories = { 'electromagnetics' },
             energy_required = 10,
             ingredients = {
                 { type = 'item', name = 'holmium-plate', amount = 2 },
@@ -2739,7 +2740,7 @@ return function()
         {
             type = 'recipe',
             name = 'lithium',
-            category = 'cryogenics-or-assembling',
+            categories = { 'chemistry' },
             auto_recycle = false,
             energy_required = 20,
             ingredients = {
@@ -2760,7 +2761,7 @@ return function()
         {
             type = 'recipe',
             name = 'lithium-plate',
-            category = 'smelting',
+            categories = { 'smelting' },
             auto_recycle = false,
             energy_required = 6.4,
             ingredients = { { type = 'item', name = 'lithium', amount = 1 } },
@@ -2771,7 +2772,7 @@ return function()
         {
             type = 'recipe',
             name = 'fluoroketone',
-            category = 'cryogenics',
+            categories = { 'cryogenics' },
             subgroup = 'fluid-recipes',
             order = 'e[cryogenics]-b[fluoroketone]',
             auto_recycle = false,
@@ -2795,7 +2796,7 @@ return function()
         {
             type = 'recipe',
             name = 'fluoroketone-cooling',
-            category = 'cryogenics',
+            categories = { 'cryogenics' },
             icon = '__space-age__/graphics/icons/fluid/fluoroketone-cooling.png',
             subgroup = 'fluid-recipes',
             order = 'e[cryogenics]-c[fluoroketone-cooling]',
@@ -2821,7 +2822,7 @@ return function()
         {
             type = 'recipe',
             name = 'cryogenic-plant',
-            category = 'cryogenics-or-assembling',
+            categories = { 'cryogenics', 'advanced-crafting' },
             energy_required = 10,
             ingredients = {
                 { type = 'item', name = 'refined-concrete', amount = 40 },
@@ -2841,7 +2842,7 @@ return function()
         {
             type = 'recipe',
             name = 'quantum-processor',
-            category = 'electronics',
+            categories = { 'electromagnetics' },
             energy_required = 30,
             ingredients = {
                 { type = 'item', name = 'tungsten-carbide', amount = 1 },
@@ -2868,7 +2869,7 @@ return function()
         {
             type = 'recipe',
             name = 'ammoniacal-solution-separation',
-            category = 'cryogenics-or-assembling',
+            categories = { 'chemistry' },
             icon = '__space-age__/graphics/icons/fluid/ammoniacal-solution-separation.png',
             subgroup = 'fluid-recipes',
             order = 'e[cryogenics]-a[ammoniacal-solution-separation]',
@@ -2896,7 +2897,7 @@ return function()
         {
             type = 'recipe',
             name = 'solid-fuel-from-ammonia',
-            category = 'cryogenics-or-assembling',
+            categories = { 'chemistry' },
             icon = '__space-age__/graphics/icons/solid-fuel-from-ammonia.png',
             energy_required = 0.5,
             enabled = false,
@@ -2918,7 +2919,7 @@ return function()
         {
             type = 'recipe',
             name = 'ammonia-rocket-fuel',
-            category = 'cryogenics-or-assembling',
+            categories = { 'chemistry' },
             localised_name = { 'recipe-name.ammonia-rocket-fuel' },
             icon = '__space-age__/graphics/icons/ammonia-rocket-fuel.png',
             energy_required = 10,
@@ -2944,7 +2945,7 @@ return function()
             name = 'acid-neutralisation',
             subgroup = 'fluid-recipes',
             order = 'd[other-chemistry]-a[acid-neutralisation]',
-            category = 'cryogenics-or-assembling',
+            categories = { 'chemistry', 'cryogenics' },
             icon = '__space-age__/graphics/icons/fluid/acid-neutralisation.png',
             auto_recycle = false,
             enabled = false,
@@ -2981,7 +2982,7 @@ return function()
             order = 'd[other-chemistry]-b[steam-condensation]',
             icon = '__space-age__/graphics/icons/fluid/steam-condensation.png',
             localised_name = { 'recipe-name.steam-condensation' },
-            category = 'chemistry',
+            categories = { 'chemistry' },
             auto_recycle = false,
             enabled = false,
             ingredients = {
@@ -3005,7 +3006,7 @@ return function()
         {
             type = 'recipe',
             name = 'carbon',
-            category = 'cryogenics-or-assembling',
+            categories = { 'chemistry', 'cryogenics' },
             icon = '__space-age__/graphics/icons/carbon.png',
             auto_recycle = false,
             enabled = false,
@@ -3027,7 +3028,7 @@ return function()
         {
             type = 'recipe',
             name = 'teslagun',
-            category = 'electronics',
+            categories = { 'electromagnetics' },
             energy_required = 30,
             ingredients = {
                 { type = 'item', name = 'holmium-plate', amount = 10 },
@@ -3041,7 +3042,7 @@ return function()
         {
             type = 'recipe',
             name = 'tesla-turret',
-            category = 'electronics',
+            categories = { 'electromagnetics' },
             energy_required = 30,
             ingredients = {
                 { type = 'item', name = 'teslagun', amount = 1 },
@@ -3056,7 +3057,7 @@ return function()
         {
             type = 'recipe',
             name = 'tesla-ammo',
-            category = 'electronics',
+            categories = { 'electromagnetics' },
             energy_required = 30,
             ingredients = {
                 { type = 'item', name = 'supercapacitor', amount = 1 },
@@ -3069,7 +3070,7 @@ return function()
         {
             type = 'recipe',
             name = 'railgun',
-            category = 'cryogenics',
+            categories = { 'cryogenics' },
             enabled = false,
             energy_required = 10,
             ingredients = {
@@ -3089,7 +3090,7 @@ return function()
         {
             type = 'recipe',
             name = 'railgun-turret',
-            category = 'cryogenics',
+            categories = { 'cryogenics' },
             enabled = false,
             energy_required = 10,
             ingredients = {
@@ -3110,7 +3111,7 @@ return function()
         {
             type = 'recipe',
             name = 'foundry',
-            category = 'metallurgy-or-assembling',
+            categories = { 'metallurgy', 'crafting-with-fluid' },
             enabled = false,
             ingredients = {
                 { type = 'item', name = 'tungsten-carbide', amount = 50 },
@@ -3125,7 +3126,7 @@ return function()
         {
             type = 'recipe',
             name = 'electrolyte',
-            category = 'electronics',
+            categories = { 'electromagnetics' },
             subgroup = 'fluid-recipes',
             order = 'f[holmium]-b[electrolyte]',
             energy_required = 5,
@@ -3140,8 +3141,22 @@ return function()
         },
         {
             type = 'recipe',
+            name = 'electromagnetic-plant',
+            categories = { 'electromagnetics', 'advanced-crafting' },
+            energy_required = 10,
+            ingredients = {
+                { type = 'item', name = 'holmium-plate', amount = 150 },
+                { type = 'item', name = 'steel-plate', amount = 50 },
+                { type = 'item', name = 'processing-unit', amount = 50 },
+                { type = 'item', name = 'refined-concrete', amount = 50 },
+            },
+            results = { { type = 'item', name = 'electromagnetic-plant', amount = 1 } },
+            enabled = false,
+        },
+        {
+            type = 'recipe',
             name = 'tungsten-carbide',
-            category = 'crafting-with-fluid',
+            categories = { 'crafting-with-fluid' },
             enabled = false,
             ingredients = {
                 { type = 'item', name = 'tungsten-ore', amount = 2 },
@@ -3152,11 +3167,12 @@ return function()
             results = { { type = 'item', name = 'tungsten-carbide', amount = 1 } },
             allow_productivity = true,
         },
+        --[[
         {
             type = 'recipe',
             name = 'wood-processing',
             icon = '__base__/graphics/icons/wood-processing.png',
-            category = 'organic',
+            categories = { 'organic' },
             subgroup = 'raw-material',
             order = 'b[chemistry]-f[wood-processing]',
             enabled = false,
@@ -3185,10 +3201,11 @@ return function()
             results = { { type = 'item', name = 'agricultural-tower', amount = 1 } },
             enabled = false,
         },
+        ]]
         {
             type = 'recipe',
             name = 'coal-synthesis',
-            category = 'chemistry',
+            categories = { 'chemistry' },
             auto_recycle = false,
             energy_required = 2,
             ingredients = {
@@ -3215,7 +3232,7 @@ return function()
             name = 'foundation',
             energy_required = 30,
             enabled = false,
-            category = 'crafting-with-fluid',
+            categories = { 'crafting-with-fluid' },
             ingredients = {
                 { type = 'item', name = 'tungsten-plate', amount = 4 },
                 { type = 'item', name = 'lithium-plate', amount = 4 },
@@ -3229,7 +3246,7 @@ return function()
             type = 'recipe',
             name = 'ice-platform',
             always_show_made_in = true,
-            category = 'crafting-with-fluid',
+            categories = { 'crafting-with-fluid' },
             energy_required = 30,
             ingredients = {
                 { type = 'fluid', name = 'ammonia', amount = 400 },

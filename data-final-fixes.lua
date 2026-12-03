@@ -69,7 +69,7 @@ end
 --- Remove lab inputs
 for _, lab in pairs(data.raw.lab) do
     for i = #lab.inputs, 1, -1 do
-        if not data.raw.tool[lab.inputs[i]] then
+        if not data.raw.item[lab.inputs[i]] then
             table.remove(lab.inputs, i)
         end
     end
@@ -88,8 +88,11 @@ for _, tech in pairs(data.raw.technology) do
     --- Remove invalid ingredients
     local ingredients = tech.unit and tech.unit.ingredients or {}
     for i = #ingredients, 1, -1 do
-        if not data.raw.tool[ingredients[i][1]] then
+        if not data.raw.item[ingredients[i][1]] then
             table.remove(tech.unit.ingredients, i)
         end
     end
 end
+
+
+--log(serpent.block(data.raw))

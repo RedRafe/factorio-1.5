@@ -1895,7 +1895,7 @@ stds.factorio_control = {
                 equipment_grid = { read_only = true, other_fields = true },
                 fluid = { read_only = true, other_fields = true },
                 font = { read_only = true, other_fields = true },
-                fuel_category = { read_only = true, other_fields = true },
+                fuel_categories = { read_only = true, other_fields = true },
                 item = { read_only = true, other_fields = true },
                 item_group = { read_only = true, other_fields = true },
                 item_subgroup = { read_only = true, other_fields = true },

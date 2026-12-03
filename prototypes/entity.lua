@@ -3,9 +3,7 @@ return function()
     data.raw.character.character.animations[4] = nil
     data.raw.character.character.crafting_categories = {
         'crafting',
-        'electronics-or-assembling',
-        'metallurgy-or-assembling',
-        'recycling-or-hand-crafting',
+        'hand-crafting',
     }
     data.raw['cargo-pod']['cargo-pod'].subgroup = nil
     data.raw['character-corpse']['character-corpse'].armor_picture_mapping['mech-armor'] = nil
@@ -37,63 +35,35 @@ return function()
 
     local crafters = data.raw['assembling-machine']
     crafters['assembling-machine-1'].crafting_categories = {
-        'parameters',
         'crafting',
-        'basic-crafting',
         'advanced-crafting',
-        'metallurgy-or-assembling',
-        'electronics-or-assembling',
     }
     crafters['assembling-machine-2'].crafting_categories = {
-        'parameters',
         'crafting',
-        'basic-crafting',
         'advanced-crafting',
         'crafting-with-fluid',
-        'metallurgy-or-assembling',
-        'electronics-or-assembling',
-        'cryogenics-or-assembling',
-        'crafting-with-fluid-or-metallurgy',
     }
     crafters['assembling-machine-3'].crafting_categories = {
-        'parameters',
         'crafting',
-        'basic-crafting',
         'advanced-crafting',
         'crafting-with-fluid',
-        'metallurgy-or-assembling',
-        'electronics-or-assembling',
-        'cryogenics-or-assembling',
-        'crafting-with-fluid-or-metallurgy',
     }
     crafters['biochamber'].energy_source = table.deepcopy(crafters['chemical-plant'].energy_source)
     crafters['biochamber'].crafting_categories = {
         'organic',
-        'parameters',
         'chemistry',
-        'cryogenics-or-assembling',
     }
     crafters['chemical-plant'].crafting_categories = {
-        'parameters',
         'chemistry',
-        'cryogenics-or-assembling',
     }
     crafters['cryogenic-plant'].crafting_categories = {
-        'parameters',
         'oil-processing',
-        'cryogenics-or-assembling',
-        'cryogenics',
+        'cryogenics'
     }
     crafters['foundry'].crafting_categories = {
-        'parameters',
-        'smelting',
         'metallurgy',
-        'metallurgy-or-assembling',
-        'crafting-with-fluid-or-metallurgy',
     }
     crafters['oil-refinery'].crafting_categories = {
-        'parameters',
         'oil-processing',
-        'cryogenics-or-assembling',
     }
 end

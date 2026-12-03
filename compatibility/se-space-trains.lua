@@ -1,13 +1,10 @@
+-- source https://mods.factorio.com/mod/se-space-trains
+
 if not mods['se-space-trains'] then
     return
 end
 
-data.raw.recipe['space-locomotive'].category = 'electronics'
-data.raw.recipe['space-cargo-wagon'].category = 'electronics'
-data.raw.recipe['space-fluid-wagon'].category = 'electronics'
-data.raw.recipe['space-train-battery-charging-station'].category = 'electronics'
 data.raw.recipe['space-train-battery-charging-station'].subgroup = nil
-data.raw.recipe['space-train-battery-pack'].category = 'electronics'
 data.raw.recipe['space-train-battery-pack'].subgroup = nil --'fulgora-processes'
 data.raw.recipe['space-train-battery-pack-refurbish'].subgroup = nil --'fulgora-processes'
 data.raw.recipe['space-train-discharged-battery-pack-recycling'].subgroup = nil --'fulgora-processes'

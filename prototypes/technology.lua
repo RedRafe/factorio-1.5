@@ -5110,7 +5110,7 @@ return function()
         {
             type = 'technology',
             name = 'recycling',
-            icon = '__quality__/graphics/technology/recycling.png',
+            icon = '__recycler__/graphics/technology/recycling.png',
             icon_size = 256,
             effects = {
                 {
@@ -5134,6 +5134,7 @@ return function()
 
     -- ==================================================================== Space Age
     data:extend({
+        --[[
         {
             type = 'technology',
             name = 'agriculture',
@@ -5156,6 +5157,7 @@ return function()
                 time = 60,
             },
         },
+        ]]
         {
             type = 'technology',
             name = 'battery-mk3-equipment',
@@ -5573,14 +5575,6 @@ return function()
                 {
                     type = 'unlock-recipe',
                     recipe = 'casting-low-density-structure',
-                },
-                {
-                    type = 'unlock-recipe',
-                    recipe = 'molten-iron',
-                },
-                {
-                    type = 'unlock-recipe',
-                    recipe = 'molten-copper',
                 },
                 {
                     type = 'unlock-recipe',
@@ -6082,6 +6076,7 @@ return function()
             },
             upgrade = true,
         },
+        --[[
         {
             type = 'technology',
             name = 'tree-seeding',
@@ -6104,6 +6099,7 @@ return function()
                 time = 60,
             },
         },
+        ]]
         {
             type = 'technology',
             name = 'tungsten-carbide',
